@@ -1,0 +1,13 @@
+# Render reads this file and sets everything up by itself.
+services:
+  - type: web
+    name: ctdrone
+    runtime: docker
+    region: singapore
+    plan: free
+    healthCheckPath: /healthz
+# To keep the scoreboard for good, use a paid plan and remove the # marks below.
+#    disk:
+#      name: scores
+#      mountPath: /data
+#      sizeGB: 1
